@@ -27,7 +27,8 @@ nav a.active {
 nav a:hover {
     background-color: #555;
 }
-main {
+
+.homepage main {
     margin: 25px auto;
 }
 
@@ -35,20 +36,125 @@ main {
     display: flex;
     align-items: center;
     gap: 30px;
-    background-color: white;
     padding: 25px;
     border-radius: 10px;
 }
 
 .intro img {
-    height: auto;
+    width:100%;
+    border: 3px solid black;
     border-radius: 10px;
 }
-.intro p {
-    line-height: 1.4;
+.intro div {
+    border: 3px solid black;
+    flex: 1;
+    background-color: #FDBB30;
+    border-radius: 25px;
+    padding: 5px;
 }
 
-@media (max-width: 768px) {
-    nav
+.funfact {
+    text-align: center;
+    background-color: rgb(0, 43, 96);
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px;
+}
+
+.funfact h2{
+    color:#FDBB30;
+    width: 100%; 
+}
+
+.fact {
+    display: block;
+    font-size: 20px;
+    background-color: white;
+    border-radius: 10px;
+    border: 3px solid #FDBB30;
+    margin: 10px;
+}
+
+.fact h4 {
+    background-color: rgb(0, 43, 96);
+    color: white;
+    padding: 10px;
+    margin: 0;
+    border-radius: 5px;
+}
+
+.childhood nav {
+    background-color: black;
+}
+
+.childhood nav a {
+    color: #EE6730;
+
+}
+
+.childhood nav a.active {
+    background-color: #EE6730;
+    color: white;
+
+}
+
+.childhood nav a:hover {
+    background-color: #555;
+}
+
+.chpara1, .chpara2, .chpara3 {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 15px;
+    border-left: 5px solid #EE6730;
+    box-shadow: 0 3px 8px rgb(0, 0, 0, 0.2);
+}
+
+.child figure{
+    margin: 5px;
+}
+
+.child img {
+    border: 3px solid black;
+    border-radius: 10px;
+}
+
+.child figcaption {
+    margin-top: 10px;
+    font-size: 12px;
+    font-style: italic;
+}
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .intro {
+        flex-direction: column;
+        text-align: center;
+    }
+    .fact {
+        width: 80%;
+    }
+
+    .chpara1, .chpara2, .chpara3 {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .chpara1 img, .chpara2 img, .chpara3 img{
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
 }
 
