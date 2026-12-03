@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="homepage.css">
 </head>
 
-<body>
+<body class="other">
     <nav>
         <a href="homepage.html">Home</a>
         <a href="childhood.html">Early Life</a>
@@ -19,7 +19,39 @@
     </nav>
 
     <main>
+        <section class="form">
+            <h2>Share Your Suggestion</h2>
+            <form action="#" method="post">
+            <label for="VisitorName">Name: </label>
+                <input type="text" id="VisitorName" name="VisitorName" required>
+            <label for="VisitorEmail">Email: </label>
+                <input type="email" id="VisitorEmail" name="VisitorEmail" required>
+            <label for="Topic">Chapter or Topic</label>
+            <select id="Topic" name="Topic" required>
+                <option value="">Choose a Chapter:</option>
+                <option value="childlife">Early Life</option>
+                <option value="collegelife">College</option>
+                <option value="NBAcareer">Career</option>
+                <option value="statistics">Statistics</option>
+            </select>
 
+            <label for="Source">Type of Source:</label>
+            <select id="Source" name="Source" required>
+                <option value="">Choose a Source</option>
+                <option value="book">Book</option>
+                <option value="video">Video</option>
+                <option value="interview">Interview</option>
+                <option value="article">Article</option>
+                <option value="other">Other</option>
+            </select>
+
+            <label for="description">Description:</label>
+            <textarea id="description" name="description" rows="6"
+                        placeholder="Write down the story and reference you want to suggest..."></textarea>
+            <button type="submit">Submit</button>            
+
+            </form>
+        </section>
     </main>
 
     <footer>

@@ -1,3 +1,4 @@
+/*homepage*/
 body {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
@@ -85,33 +86,32 @@ nav a:hover {
     border-radius: 5px;
 }
 
+/*childhood page*/
 .childhood nav {
     background-color: black;
 }
 
 .childhood nav a {
     color: #EE6730;
-
 }
 
 .childhood nav a.active {
     background-color: #EE6730;
     color: white;
-
 }
 
 .childhood nav a:hover {
     background-color: #555;
 }
 
-.chpara1, .chpara2, .chpara3 {
+.childhood div {
     display: flex;
     align-items: center;
     padding: 15px;
     margin: 15px;
     border-radius: 15px;
     border-left: 5px solid #EE6730;
-    box-shadow: 0 3px 8px rgb(0, 0, 0, 0.2);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
 }
 
 .child figure{
@@ -123,11 +123,197 @@ nav a:hover {
     border-radius: 10px;
 }
 
-.child figcaption {
-    margin-top: 10px;
-    font-size: 12px;
-    font-style: italic;
+/* college page */
+
+.college nav {
+    background-color: #AD0000;
 }
+
+.college nav a {
+    color: white;
+}
+
+.college nav a.active {
+    background-color: #FDB913;
+    color: #AD0000;
+
+}
+
+.college nav a:hover {
+    background-color: #555;
+}
+
+.UOL h1 {
+    color:#AD0000;
+    text-align: center;
+}
+
+.UOL div {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 15px;
+    border-left: 5px solid #FDB913;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.UOL figure{
+    margin: 5px;
+}
+
+.UOL img {
+    border: 3px solid black;
+    border-radius: 10px;
+}
+
+
+/*stat page*/
+
+.stat nav {
+    background-color: white;
+    border: 5px solid #6F263D;
+    
+}
+
+.stat nav a {
+    color:  #6F263D;
+}
+
+.stat nav a.active {
+    background-color: #FDB913;
+    color:  #6F263D;
+
+}
+
+.stat nav a:hover {
+    background-color: #555;
+}
+
+.overview h1 {
+    color:#6F263D;
+    text-align: center;
+}
+#ov {
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+}
+.overview div {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 15px;
+    border-left: 5px solid #6F263D;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.season-stats h2 {
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.jazz h2 {
+    color: #753BBD;
+}
+
+.jazz table {
+    width:100%;
+    border-collapse: collapse;
+}
+
+.jazz th {
+    background-color: #753BBD;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.jazz th:nth-child(even) {
+    background-color: #f0e8fa;
+    color:#753BBD;
+}
+
+.cav h2 {
+    color: #6F263D;
+}
+
+.cav table {
+    width:100%;
+    border-collapse: collapse;
+}
+
+.cav th {
+    background-color: #6F263D;
+    color: #FDBB30;
+    padding: 10px;
+    text-align: center;
+}
+
+.cav th:nth-child(odd) {
+    background-color: #f8e9ed;
+    color:#6F263D;
+}
+
+/*Other page*/
+
+.other nav {
+    background-color: black;
+}
+
+.other nav a {
+    color: rgb(253, 187, 48);
+}
+
+.other nav a.active {
+    background-color: rgb(134, 0, 56);
+    color: white;
+}   
+
+.other nav a:hover {
+    background-color: #555;
+}
+
+.form {
+    background-color: black;
+    color: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px;
+}
+
+.form h2 {
+    color:rgb(253, 187, 48);
+    text-align: center;
+}
+
+.form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form label {
+    font-weight: bold;
+}
+
+.form input, select, textarea {
+    padding: 10px;
+    font-size: 15px;
+    border: 3px solid rgb(253, 187, 48);
+    border-radius: 5px;
+}
+
+.form button {
+    background-color: rgb(134, 0, 56);
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    border: 3px solid rgb(253, 187, 48);
+}
+
 @media (max-width: 600px) {
     nav {
         flex-direction: column;
@@ -146,15 +332,41 @@ nav a:hover {
         width: 80%;
     }
 
-    .chpara1, .chpara2, .chpara3 {
+    .childhood div {
         flex-direction: column;
         text-align: center;
     }
 
-    .chpara1 img, .chpara2 img, .chpara3 img{
+    .childhood img{
         width: 100%;
         max-width: 100%;
         height: auto;
+    }
+
+    .UOL div {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .UOL img{
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .overview div {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .jazz, .cav {
+        overflow-x: auto;
+    }
+
+    .other .form {
+        width: 100%;
+        margin: 10px;
+        padding: 15px;
     }
 }
 
