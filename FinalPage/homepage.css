@@ -332,7 +332,7 @@ figcaption {
 }
 
 .overview div {
-    display: block;
+    display: flex;
     align-items: center;
     padding: 15px;
     margin: 15px;
@@ -385,7 +385,7 @@ figcaption {
     text-align: center;
 }
 
-.jazz tbody tr :nth-child(even) {
+.jazz tbody tr:nth-child(even) {
     background-color: #f0e8fa;
     color:#753BBD;
 }
