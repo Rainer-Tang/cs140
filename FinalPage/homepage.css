@@ -29,13 +29,19 @@ nav a:hover {
     background-color: #555;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 .homepage main {
     margin: 25px auto;
 }
 
-figure a {
-    font-size: 10px;
+figcaption {
+    font-size: 12px;
     text-align: left;
+    margin-top: 5px;
 }
 
 .intro {
@@ -49,11 +55,14 @@ figure a {
 .intro img {
     width:100%;
     display: block;
-    max-width: 100%;
-    height: auto;
     border: 3px solid black;
     border-radius: 10px;
 }
+
+.intro figcaption a{
+    color:rgb(0, 43, 96);
+}
+
 .intro div {
     border: 3px solid black;
     flex: 1;
@@ -129,7 +138,11 @@ figure a {
 .child img {
     border: 3px solid black;
     border-radius: 10px;
-    max-width: 100%;
+    max-width: 300px;
+}
+
+.child figcaption a{
+    color: #EE6730;
 }
 
 /* college page */
@@ -174,6 +187,11 @@ figure a {
 .UOL img {
     border: 3px solid black;
     border-radius: 10px;
+    max-width: 300px;
+}
+
+.UOL figcaption a {
+    color: #AD0000;
 }
 
 .colvideo {
@@ -183,7 +201,6 @@ figure a {
     padding: 20px;
     margin: 20px;
     border-radius: 15px;
-    border-left: 5px solid #FDB913;
 }
 
 .colvideo h2{
@@ -192,8 +209,92 @@ figure a {
 
 .colvideo iframe{
     width: 100%;
-    max-width: 500px;
+    max-width: 560px;
+    max-height: 315px;
     border: 3px solid #FDB913;
+    border-radius: 10px;
+}
+
+/*career page*/
+.careerbody nav {
+    background-color: #753BBD;
+}
+
+.careerbody nav a {
+    color: #F9A01B;
+}
+
+.careerbody nav a.active {
+    background-color: #F9A01B;
+    color: white;
+}
+
+.careerbody nav a:hover {
+    background-color: #555;
+}
+
+.careerbody h1 {
+    text-align: center;
+    width: 100%;
+}
+
+.career-intro {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 15px;
+    border: 5px solid #753BBD;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.career h2 {
+    text-align: center;
+    width: 100%;
+}
+
+.career div {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 15px;
+    border-left: 5px solid #753BBD;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.career figure{
+    margin: 5px;
+}
+
+.career img {
+    border: 3px solid black;
+    border-radius: 10px;
+    max-width: 300px;
+}
+
+.career figcaption a {
+    color: #753BBD;
+}
+
+.carvideo {
+    text-align: center;
+    background-color: #753BBD;
+    color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+.carvideo h2{
+    color: white;
+}
+
+.carvideo iframe{
+    width: 100%;
+    max-width: 560px;
+    max-height: 315px;
+    border: 3px solid #F9A01B;
     border-radius: 10px;
 }
 
@@ -223,13 +324,15 @@ figure a {
     color:#6F263D;
     text-align: center;
 }
+
 #ov {
     padding: 10px;
     margin: 10px;
     text-align: center;
 }
+
 .overview div {
-    display: flex;
+    display: block;
     align-items: center;
     padding: 15px;
     margin: 15px;
@@ -269,16 +372,28 @@ figure a {
     padding: 10px;
 }
 
-.jazz th {
+.jazz thead th {
+    background-color: #753BBD;
+    color: white;
+    font-weight: bold;
+}
+
+.jazz tbody tr {
     background-color: #753BBD;
     color: white;
     padding: 10px;
     text-align: center;
 }
 
-.jazz th:nth-child(even) {
+.jazz tbody tr :nth-child(even) {
     background-color: #f0e8fa;
     color:#753BBD;
+}
+
+.jazz td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
 }
 
 .cav h2 {
@@ -296,16 +411,28 @@ figure a {
     padding: 10px;
 }
 
-.cav th {
+.cav thead th {
+    background-color: #6F263D;
+    color: #FDBB30;
+    font-weight: bold;
+}
+
+.cav tbody tr {
     background-color: #6F263D;
     color: #FDBB30;
     padding: 10px;
     text-align: center;
 }
 
-.cav th:nth-child(odd) {
+.cav tbody tr:nth-child(odd) {
     background-color: #f8e9ed;
     color:#6F263D;
+}
+
+.cav td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
 }
 
 /*Other page*/
@@ -325,6 +452,15 @@ figure a {
 
 .other nav a:hover {
     background-color: #555;
+}
+
+.charity {
+    text-align: center;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 15px;
+    border-left: 5px solid rgb(253, 187, 48);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
 }
 
 .form {
@@ -350,7 +486,7 @@ figure a {
     font-weight: bold;
 }
 
-.form input, select, textarea {
+.form input, .form select, .form textarea {
     padding: 10px;
     font-size: 15px;
     border: 3px solid rgb(253, 187, 48);
@@ -393,6 +529,7 @@ figure a {
 
     .fact {
         width: 80%;
+        align-items: center;
     }
 
     .childhood div {
@@ -425,6 +562,30 @@ figure a {
     .colvideo iframe{
         width: 100%;
         max-width: 100%;
+        aspect-ratio: 16/9;
+        height: auto;
+    }
+
+    .career div {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .career img{
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .carvideo {
+        padding: 10px;
+        margin: 10px;
+    }
+
+    .carvideo iframe{
+        width: 100%;
+        max-width: 100%;
+        aspect-ratio: 16/9;
         height: auto;
     }
 
@@ -443,9 +604,16 @@ figure a {
     }
 
     .other .form {
-        width: 100%;
+        width: 90%;
         margin: 10px;
         padding: 15px;
+        box-sizing: border-box;
     }
+
+    .form input, .form select, .form textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
 }
 

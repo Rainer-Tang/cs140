@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Other Page</title>
+    <title>Suggestion Page</title>
     <link rel="stylesheet" href="homepage.css">
 </head>
 
@@ -14,20 +14,30 @@
         <a href="college.html">College</a>
         <a href="career.html">Career</a>
         <a href="stat.html">Statistics</a>
-        <a href="other.html" class="active">Other</a>
+        <a href="other.html" class="active">Suggestion</a>
         
     </nav>
 
     <main>
+        <section class="charity">
+            <h2>Giving Back to the Community</h2>
+            <p>Donovan Mitchell and his family established the SPIDACARES Foundation in 2019 to be able to give back to the community. It provides support through education, sporting programs, scholarships, and families in need. For instance, donations from Donovan's basketball camp went to help families that were transitioning out of emergency shelters by furnishing their homes.<br>
+                Source: <a href="https://spidacares.org/">SPIDACARES</a>
+            </p>
+
+            <h3>THANK YOU FOR VISITING THE WEBSITE!!<br>YOUR SUGGESTION WILL HELP US CONTINUE TO IMPROVE!!</h3>
+        </section>
+
+
         <section class="form">
             <h2>Share Your Suggestion</h2>
-            <form action="#" method="post">
-            <label for="VisitorName">Name: </label>
-                <input type="text" id="VisitorName" name="VisitorName" required>
-            <label for="VisitorEmail">Email: </label>
-                <input type="email" id="VisitorEmail" name="VisitorEmail" required>
-            <label for="Topic">Chapter or Topic</label>
-            <select id="Topic" name="Topic" required>
+            <form action="#" method="post" id="thisForm">
+            <label for="visitorName">Name: </label>
+                <input type="text" id="visitorName" name="VisitorName">
+            <label for="visitorEmail">Email: </label>
+                <input type="email" id="visitorEmail" name="VisitorEmail" required>
+            <label for="topic">Chapter or Topic</label>
+            <select id="topic" name="Topic" required>
                 <option value="">Choose a Chapter:</option>
                 <option value="childlife">Early Life</option>
                 <option value="collegelife">College</option>
@@ -35,8 +45,8 @@
                 <option value="statistics">Statistics</option>
             </select>
 
-            <label for="Source">Type of Source:</label>
-            <select id="Source" name="Source" required>
+            <label for="source">Type of Source:</label>
+            <select id="source" name="Source" required>
                 <option value="">Choose a Source</option>
                 <option value="book">Book</option>
                 <option value="video">Video</option>
@@ -47,7 +57,7 @@
 
             <label for="description">Description:</label>
             <textarea id="description" name="description" rows="6"
-                        placeholder="Write down the story and reference you want to suggest..."></textarea>
+                        placeholder="Write down the story and reference you want to suggest..." required></textarea>
             <button type="submit">Submit</button>            
 
             </form>
@@ -57,5 +67,9 @@
     <footer>
     <p>&copy; 2026 Rainer Tang</p>
     </footer>
+
+    <script src="final.js"></script>
+
+
 </body>
 </html>
